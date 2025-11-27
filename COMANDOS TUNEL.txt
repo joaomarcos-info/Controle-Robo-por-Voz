@@ -1,0 +1,4 @@
+npx localtunnel --port 5005
+
+
+npx localtunnel --port 5005 --subdomain meu-carrinho
